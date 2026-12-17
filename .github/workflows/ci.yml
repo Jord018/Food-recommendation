@@ -32,7 +32,7 @@ jobs:
         if: ${{ env.SONAR_TOKEN != '' }}
         env:
           SONAR_HOST_URL: ${{ secrets.SONAR_HOST_URL || 'https://sonarcloud.io' }}
-          SONAR_ORGANIZATION: ${{ vars.SONAR_ORGANIZATION || 'jord018' }}
+          SONAR_ORGANIZATION: ${{ vars.SONAR_ORGANIZATION || 'scannerapp' }}
           SONAR_PROJECT_KEY: ${{ vars.SONAR_PROJECT_KEY || 'Jord018_Food-recommendation' }}
         run: ./gradlew sonar --no-configuration-cache
 
